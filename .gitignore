@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets & credentials
+.env
+*.tfvars
+credentials/
+*-credentials*.json
+application_default_credentials.json
+
+# Pipeline outputs
+output/
+
+# pyvis local assets (only created if cdn_resources is local)
+lib/
+
+# Data drop-ins (keep generators, ignore real exports)
+data/hris.csv
+data/calendar.csv
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignored as per user request
+SAMPLE_README.md
+*.pdf

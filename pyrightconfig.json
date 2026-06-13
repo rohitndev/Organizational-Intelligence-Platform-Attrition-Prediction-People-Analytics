@@ -1,0 +1,6 @@
+{
+  "include": ["src", "data", "dashboards", "tests", "main.py"],
+  "extraPaths": ["."],
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "none"
+}
